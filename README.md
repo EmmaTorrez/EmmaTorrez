@@ -29,5 +29,6 @@ Ingeniera de Sistemas enfocada en desarrollo de apps, backends en la nube y fluj
 
 <p align="center">
   <img src="https://github-readme-stats-chi-peach-71.vercel.app/api?username=EmmaTorrez&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=2B5BBD&icon_color=1124BB&text_color=A1A1A1&bg_color=0,000000,130F40" alt="Estadísticas de GitHub de EmmaTorrez" />
+  <br />
   <img src="https://github-readme-stats-chi-peach-71.vercel.app/api/top-langs/?username=EmmaTorrez&layout=compact&title_color=2B5BBD&text_color=A1A1A1&bg_color=0,000000,130F40" alt="Lenguajes más usados de EmmaTorrez" />
 </p>
