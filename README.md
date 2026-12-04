@@ -9,7 +9,7 @@ Ingeniera de Sistemas enfocada en desarrollo de apps, backends en la nube y fluj
 ## Conecta conmigo
 
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@tu_canal)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TU_USUARIO)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EmmaTorrez)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tu_usuario)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tu_usuario)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@tu_usuario)
@@ -27,6 +27,7 @@ Ingeniera de Sistemas enfocada en desarrollo de apps, backends en la nube y fluj
 
 ## Estadísticas en GitHub
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=EmmaTorrez&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=2B5BBD&icon_color=1124BB&text_color=A1A1A1&bg_color=0,000000,130F40" alt="my Github Stats"/>
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact&theme=dark)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EmmaTorrez&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=2B5BBD&icon_color=1124BB&text_color=A1A1A1&bg_color=0,000000,130F40" alt="Estadísticas de GitHub de EmmaTorrez" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmmaTorrez&layout=compact&title_color=2B5BBD&text_color=A1A1A1&bg_color=0,000000,130F40" alt="Lenguajes más usados de EmmaTorrez" />
+</p>
